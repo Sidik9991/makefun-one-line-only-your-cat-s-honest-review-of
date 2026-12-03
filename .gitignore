@@ -1,0 +1,8 @@
+.tmp/
+kit/
+kit.tar.gz
+BUILD-STATUS.md
+makefun-keypair.json
+__pycache__/
+*.pyc
+/output/
